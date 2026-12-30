@@ -10,6 +10,8 @@ Seiko Atelier is a premium, immersive and interactive website inspired by the cr
 
 The website combines luxury aesthetics, cinematic animations, interactive 3D watch visualization, real-time clocks and mechanical movement demonstrations to deliver a sophisticated digital experience.
 
+![Seiko Atelier](./alpine.webp)
+
 ## ✨ Features
 
 - Luxury and cinematic website design
@@ -21,8 +23,9 @@ The website combines luxury aesthetics, cinematic animations, interactive 3D wat
 - International time-zone selection
 - Mechanical movement visualization
 - Animated balance wheel
-- Mechanical ticking sound effects
+- Realistic synthesized ticking sound effects
 - Responsive design for desktop and mobile
+- Official manufacturer specification links
 
 ## ⌚ Watch Collection
 
@@ -48,7 +51,7 @@ The website combines luxury aesthetics, cinematic animations, interactive 3D wat
 | JavaScript | Interactive functionality |
 | Canvas API | Real-time analog watch hands |
 | Web Audio API | Mechanical ticking sounds |
-| WebP | Website image assets |
+| WebP | Website imagery |
 
 ## 📂 Project Structure
 
@@ -60,7 +63,10 @@ Seiko-Atelier/
 ├── atelier.js
 ├── catalog.js
 ├── skeleton.js
+│
 ├── collection/
+│   └── Watch Images
+│
 ├── alpine.webp
 ├── alpinist-live.webp
 ├── balance.webp
@@ -69,21 +75,23 @@ Seiko-Atelier/
 ├── leather.webp
 ├── macro.webp
 ├── timepiece.webp
+│
 └── README.md
 ```
 
 ## 🚀 Installation and Usage
 
 1. Download or clone the repository.
-2. Open the project folder.
-3. Open `index.html` in your browser.
-4. Enjoy the interactive watch experience.
+2. Extract the project files if necessary.
+3. Open the project folder.
+4. Open `index.html` in your browser.
+5. Enjoy the interactive watch experience.
 
 No additional frameworks, API keys or installations are required.
 
 ## 🌍 World Time
 
-The website supports multiple time zones:
+The website supports multiple time zones, including:
 
 - Local Time
 - Tokyo
@@ -105,6 +113,7 @@ The website supports multiple time zones:
 - Additional luxury watch collections
 - Enhanced 3D watch models
 - Virtual watch customization
+- More interactive mechanical movement demonstrations
 - Improved animations and visual effects
 
 ## 👨‍💻 Developer
@@ -121,8 +130,8 @@ The website supports multiple time zones:
 This website is an independent educational and portfolio project.
 It is not officially affiliated with or endorsed by Seiko.
 
-All trademarks and product imagery belong to their respective
-owners. Verify image usage permissions before publishing.
+All respective trademarks and product imagery belong to their
+respective owners. Verify image usage permissions before publishing.
 
 ---
 
