@@ -10,7 +10,7 @@ Seiko Atelier is a premium, immersive and interactive website inspired by the cr
 
 The website combines luxury aesthetics, cinematic animations, interactive 3D watch visualization, real-time clocks and mechanical movement demonstrations to deliver a sophisticated digital experience.
 
-![Seiko Atelier](./alpine.webp)
+![Seiko Atelier](Seiko-Atelier/alpine.webp)
 
 ## ✨ Features
 
